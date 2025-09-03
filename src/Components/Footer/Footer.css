@@ -1,0 +1,138 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background-color: #fff;
+  color: #000;
+  font-family: Arial, sans-serif;
+  gap: 50px;
+  margin-top: 30px;
+ 
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo img {
+  width: 50px;
+  height: auto;
+}
+
+.footer-logo p {
+  font-size:46px;
+  font-weight:700;
+  /* margin: 0; */
+}
+
+.footer-link {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  margin: 20px 0;
+  padding: 0;
+}
+
+.footer-link li {
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-link li:hover {
+  color: #ff4c4c;
+}
+
+.footer-social-icon {
+  display: flex;
+  gap: 20px;
+  /* margin-bottom: 20px; */
+}
+
+.footer-icons-container {
+  /* width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s; */
+  padding: 10px;
+  padding-bottom: 6px;
+  background: #fbfbfb;
+  border: 1px solid #ebebeb;
+}
+
+.footer-icons-container img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-icons-container:hover {
+  background-color: #f2f2f2;
+}
+
+.footer-copyright {
+    display: flex;
+    flex-direction: column;
+  text-align: center;
+  width: 100%;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-copyright hr {
+    width: 80%;
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 50px;
+  border-radius: 10px;
+  height: 3px;
+  
+  
+}
+
+.footer-copyright p {
+  font-size: 14px;
+  margin: 0;
+  color: #555;
+}
+
+
+
+
+@media(max-width:800px){
+  .footer{
+    gap: 20px;
+  }
+  .footer-logo{
+    gap: 10px;
+    align-items: end;
+
+  }
+  .footer-logo img{
+    width: 40px;
+  }
+  .footer-logo p{
+    font-size: 25px;
+  }
+  .footer-link{
+    font-size: 14px;
+    gap: 10px;
+  }
+  .footer-social-icon img{
+    width: 22px;
+  }
+  .footer-copyright{
+    font-size: 13px;
+  }
+  .footer-copyright hr{
+    width: 100%;
+  }
+}
